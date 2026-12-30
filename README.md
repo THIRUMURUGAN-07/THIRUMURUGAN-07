@@ -3,7 +3,7 @@
   <img src="https://user-images.githubusercontent.com/10498744/210012254-234538ff-d198-48aa-8964-37e6fd45d227.gif" alt="MasterHead" />
 </p>
 
-<h1 align="center">Hi 👋, I'm THIRUMURURGAN L</h1>
+<h1 align="center">Hi 👋, I'm THIRUMURUGAN L</h1>
 <h3 align="center"><i>Full Stack Developer | Problem Solver | DSA Enthusiast | Java Programmer</i></h3>
 
 ---
